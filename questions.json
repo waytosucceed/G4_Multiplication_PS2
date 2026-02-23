@@ -1,0 +1,242 @@
+{
+  "heading": "G4Multiplication Facts",
+  "topics": [
+    {
+        "heading": "Multiplication Facts",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "To count snacks, Arya makes 5 equal jumps of 2 on a number line starting from 0.<br>Where does Arya land?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "While arranging decorations, Arya starts at 2 on a number line.<br>She makes 4 equal jumps of 2. <br>At which number does she stop?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Arya checks the number of plates using a number line.<br>She starts at 0 and makes 6 equal jumps of 3.<br>Where does Arya land after the jumps?"
+    ],
+    "options": [
+      { "text": "15" },
+      { "text": "18" },
+      { "text": "20" },
+      { "text": "22" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "While arranging decorations, Arya uses a number line.<br> She starts at 0 and makes 8 equal jumps of 5.<br> The last mark she reaches is 40.<br>Which multiplication sentence matches the last mark?"
+    ],
+    "options": [
+      { "text": "7 × 5 = 35" },
+      { "text": "8 × 5 = 40" },
+      { "text": "9 × 5 = 45" },
+      { "text": "6 × 5 = 30" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Arya checks the number of plates using another number line.<br> She starts at 0 and makes 7 equal jumps of 2.<br> The last mark she reaches is 14.<br>Which multiplication sentence matches the last mark?"
+    ],
+    "options": [
+      { "text": "2 × 6 = 12" },
+      { "text": "2 × 7 = 12" },
+      { "text": "7 × 3 = 14" },
+      { "text": "7 × 2 = 14" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Arya keeps one box of party hats on the table. Each box has 9 hats.<br>Which multiplication statement correctly shows this situation?"
+    ],
+    "options": [
+      { "text": "1 × 9 = 1" },
+      { "text": "9 × 1 = 9" },
+      { "text": "1 × 9 = 0" },
+      { "text": "9 × 1 = 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Arya prepares 1 box of party hats. The box contains 12 hats.<br>Which multiplication sentence matches this situation?"
+    ],
+    "options": [
+      { "text": "1 × 12 = 1" },
+      { "text": "12 × 1 = 12" },
+      { "text": "1 × 12 = 0" },
+      { "text": "12 × 0 = 0" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Arya checks an empty table where no snack trays were placed. Each tray was planned to have 6 snacks.<br>Which multiplication sentence correctly represents this situation?"
+    ],
+    "options": [
+      { "text": "6 × 0 = 6" },
+      { "text": "0 × 6 = 6" },
+      { "text": "6 × 0 = 0" },
+      { "text": "0 × 6 = 1" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Arya compares the number of balloons prepared for different areas of the party.<br>Arrange the following from smallest to greatest:<br> 7 × 1, 7 × 10, 7 × 100"
+    ],
+    "options": [
+      { "text": "7 × 10 < 7 × 1 < 7 × 100" },
+      { "text": "7 × 1 < 7 × 10 < 7 × 100" },
+      { "text": "7 × 100 < 7 × 10 < 7 × 1" },
+      { "text": "7 × 10 < 7 × 100 < 7 × 1" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Arya arranges gift bags in different quantities.<br>Arrange the following from greatest to smallest:<br> 4 × 100, 4 × 10, 4 × 1"
+    ],
+    "options": [
+      { "text": "4 × 1 > 4 × 10 > 4 × 100" },
+      { "text": "4 × 10 > 4 × 1 > 4 × 100" },
+      { "text": "4 × 100 > 4 × 10 > 4 × 1" },
+      { "text": "4 × 10 > 4 × 100 > 4 × 1" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Arya prints 8 tickets for each of 1000 guests at the party.<br>Fill in the blank to find the total number of tickets.<br><b style='font-size:3.5rem'>8 × 1000 =</b> ______"
+    ],
+    "input": [""],
+    "answer": ["8000"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Arya prepares 5 flags for each of 10 000 guests.<br>Fill in the blank to find the total number of flags.<br><b style='font-size:3.5rem'>5 × 10,000 =</b> ______"
+    ],
+    "input": [""],
+    "answer": ["50000"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Arya packs 36 chocolates in each of 100 party bags.<br>Fill in the blank to find the total number of chocolates.<br><b style='font-size:3.5rem'>36 × 100 =</b> ______"
+    ],
+    "input": [""],
+    "answer": ["3600"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Arya says that multiplying 6 by 10,000 gives 60,000 because the number becomes ten thousand times larger.<br>Is the statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Arya says that multiplying 45 by 1,000 gives 45,000 because the digits move three places to the left.<br>Is the statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "For her party trays, Arya notes the following numbers: 60 cups in each tray, 3 trays<br>Find the total number of cups by filling in the blank.<br><b style='font-size:3.5rem'>60 × 3 =</b> ______"
+    ],
+    "input": [""],
+    "answer": ["180"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "While arranging seating for the party, Arya notes: 70 chairs in each row, 4 rows<br>Find the total number of chairs by filling in the blank.<br><b style='font-size:3.5rem'>4 × 70 =</b> ______"
+    ],
+    "input": [""],
+    "answer": ["280"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "While checking decoration sections for the party, Arya notes: 20 items in each section, 70 sections.<br>Find the total number of items by filling in the blank.<br><b style='font-size:3.5rem'>20 × 70 =</b> ______"
+    ],
+    "input": [""],
+    "answer": ["1400"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "While checking party supplies, Arya writes: 60 × 40 = 240<br>What mistake did Arya make?"
+    ],
+    "options": [
+      { "text": "She forgot a zero" },
+      { "text": "She added the numbers" },
+      { "text": "She used the wrong numbers" },
+      { "text": "There is no mistake" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "While arranging items for the party, Arya writes: 50 × 6 = 300<br>What can you say about Arya’s calculation?"
+    ],
+    "options": [
+      { "text": "She forgot the zero" },
+      { "text": "She added the numbers" },
+      { "text": "She used the wrong numbers" },
+      { "text": "The answer is correct" }
+    ],
+    "answer": 3
+  }
+]
+
+      }
+  ]
+}
